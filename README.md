@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Nguyễn Ngọc Hiếu
+- Mã học viên: 2A202603502
+- Lớp: track 1
+- Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Time-to-first-value hiện XÁM vì thiếu log cho mốc 25% ghế; trung vị dùng biên bản trong họp giao ban là 41 ngày trên 5 khách đã có kết quả.
+- Luật chạy đầu tiên: Ưu tiên Luật 2 vì cận dưới L3 là 2/7 (xấp xỉ 28,6%) so với ngưỡng 20%, và chỉ chạy sau khi CRM xác nhận ≥ 5 hồ sơ đã chốt cùng lý do mất của 2 hồ sơ.
+- Tôi sẽ KHÔNG: Giảm giá để bù thiếu bằng chứng hoặc hứa tuân thủ khi chưa có tài liệu, dù cả 2 hồ sơ đã mất ở khâu duyệt.
